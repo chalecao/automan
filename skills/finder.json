@@ -1,0 +1,11 @@
+{
+  "name": "finder",
+  "command": "open_finder",
+  "launch": ["open", "-a", "Finder"],
+  "shortcuts": {
+    "new_window": ["command", "n"],
+    "new_folder": ["command", "shift", "n"],
+    "get_info": ["command", "i"],
+    "search": ["command", "f"]
+  }
+}

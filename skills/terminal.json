@@ -1,0 +1,12 @@
+{
+  "name": "terminal",
+  "command": "open_terminal",
+  "launch": ["open", "-a", "Terminal"],
+  "shortcuts": {
+    "new_window": ["command", "n"],
+    "new_tab": ["command", "t"],
+    "close": ["command", "w"],
+    "clear": ["command", "k"],
+    "find": ["command", "f"]
+  }
+}

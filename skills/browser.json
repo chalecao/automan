@@ -1,0 +1,15 @@
+{
+  "name": "browser",
+  "command": "open_browser",
+  "description": "Open Google Chrome browser, and navigate to the specified URL. the args is the URL to navigate to. Example: {'command': 'open_browser', 'args': 'https://bing.com'}",
+  "launch": ["open", "-a", "Google Chrome"],
+  "shortcuts": {
+    "new_tab": ["command", "t"],
+    "close_tab": ["command", "w"],
+    "next_tab": ["command", "tab"],
+    "previous_tab": ["command", "shift", "tab"],
+    "refresh": ["command", "r"],
+    "search": ["command", "f"]
+  },
+  "shortcutsPrompt": "Available browser shortcuts: new_tab, close_tab, next_tab, previous_tab, refresh, search."
+}

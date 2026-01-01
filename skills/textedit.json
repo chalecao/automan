@@ -1,0 +1,17 @@
+{
+  "name": "textedit",
+  "command": "open_textedit",
+  "launch": ["open", "-a", "TextEdit"],
+  "shortcuts": {
+    "new": ["command", "n"],
+    "open": ["command", "o"],
+    "save": ["command", "s"],
+    "save_as": ["command", "shift", "s"],
+    "cut": ["command", "x"],
+    "copy": ["command", "c"],
+    "paste": ["command", "v"],
+    "select_all": ["command", "a"],
+    "undo": ["command", "z"],
+    "redo": ["command", "shift", "z"]
+  }
+}

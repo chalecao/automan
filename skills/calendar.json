@@ -1,0 +1,9 @@
+{
+  "name": "calendar",
+  "command": "open_calendar",
+  "launch": ["open", "-a", "Calendar"],
+  "shortcuts": {
+    "new_event": ["command", "n"],
+    "today": ["command", "t"]
+  }
+}

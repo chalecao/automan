@@ -1,0 +1,8 @@
+{
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "llama3",
+    "temperature": 0.3,
+    "top_p": 0.7,
+    "api_key": "ollama"
+}

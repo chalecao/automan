@@ -1,0 +1,10 @@
+{
+  "name": "notes",
+  "command": "open_notes",
+  "launch": ["open", "-a", "Notes"],
+  "shortcuts": {
+    "new_note": ["command", "n"],
+    "delete": ["command", "delete"],
+    "search": ["command", "f"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "mail",
+  "command": "open_mail",
+  "launch": ["open", "-a", "Mail"],
+  "shortcuts": {
+    "new_message": ["command", "n"],
+    "reply": ["command", "r"],
+    "forward": ["command", "j"]
+  }
+}
